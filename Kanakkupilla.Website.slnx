@@ -1,0 +1,5 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Kanakkupilla.Website/Kanakkupilla.Website.csproj" />
+  </Folder>
+</Solution>

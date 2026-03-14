@@ -1,0 +1,26 @@
+# Force consistent line endings
+* text=auto
+
+# .NET specific
+*.cs text diff=csharp
+*.csproj text
+*.slnx text
+*.axaml text
+*.xml text
+*.json text
+*.md text
+*.props text
+*.targets text
+
+# Shell scripts (keep LF even on Windows)
+*.sh text eol=lf
+
+# Binary assets
+*.png binary
+*.jpg binary
+*.ico binary
+*.db binary
+
+# Platform specific
+*.plist text
+*.pro text
