@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "component": "Innvt Framework Web token, surface, and metric snapshots",
+  "producer": "Framework",
+  "producerControl": {
+    "path": "eng/PublicSource.json",
+    "bytes": 168575,
+    "LF": 1,
+    "sha256": "0da1a76cbfd971b203cf6b143b21f2d7d5954d8fb25f5809e702941031da0dc9",
+    "selectedAtUTC": "2026-12-29T14:35:00+00:00",
+    "fileCount": 871,
+    "role": "Dated eligible source-selection provenance only; not a live whole-control dependency."
+  },
+  "license": "MPL-2.0",
+  "licenseText": {
+    "path": "LICENSES/MPL-2.0.txt",
+    "bytes": 16726,
+    "LF": 373,
+    "sha256": "fab3dd6bdab226f1c08630b1dd917e11fcb4ec5e1e020e2c16f83a0a13863e85"
+  },
+  "files": [
+    {
+      "path": "web/styles/design-tokens.css",
+      "producerPath": "web/styles/design-tokens.css",
+      "bytes": 17523,
+      "LF": 346,
+      "sha256": "80073996f32c8b16e2a3136efdb50e612b30904cd156d1bf30d9d9ce58cf216f",
+      "runtimeConsumed": true,
+      "purpose": "Runtime CSS token import (Light/Dark glass, solid fallback, and multi-device metrics)"
+    },
+    {
+      "path": "web/styles/innvt-surfaces.css",
+      "producerPath": "web/styles/innvt-surfaces.css",
+      "bytes": 13518,
+      "LF": 572,
+      "sha256": "b5a2cf8065e20f1df88c219c75d7e7d7ab0e28074f4ba96e9770e507e683f33d",
+      "runtimeConsumed": true,
+      "purpose": "Runtime CSS Frosted Blurred Glass and opaque/high-contrast/forced-colors surface primitives"
+    },
+    {
+      "path": "web/design/metrics.generated.json",
+      "producerPath": "web/design/metrics.generated.json",
+      "bytes": 806,
+      "LF": 34,
+      "sha256": "ae1ea3f6968e9c56c304a4fbaf74d5d73b4811f55fadfe8f10ebf87c3d720b5f",
+      "runtimeConsumed": false,
+      "purpose": "Version-matched source-data companion; runtime values are already emitted by the CSS"
+    }
+  ],
+  "canonicalInput": {
+    "path": "design/tokens.json",
+    "bytes": 5212,
+    "LF": 182,
+    "sha256": "75f6e6a4ae973c4622d500d299fe78c7809448becfc717072b198aa8029176dd",
+    "licenseSidecar": {
+      "path": "design/tokens.json.license",
+      "bytes": 80,
+      "LF": 2,
+      "sha256": "e97e792e10f417a536fd7c4bc711217d57f429a833e40df088c0a1608396fac2"
+    }
+  },
+  "sourceProvenance": {
+    "path": "src/Innvt.Framework.Design/PROVENANCE.md",
+    "bytes": 19557,
+    "LF": 111,
+    "sha256": "623c3340630af0d0345e15c6e9884ff1df84d69bdca807e2e4cd53b97df8a131",
+    "qualification": "Token/surface/generated-adapter family remains MPL-2.0. No Apache icon body is selected."
+  },
+  "productAdapter": "../../styles/kanakkupilla-theme.css is separate product-owned source; root-host palette only, preserving canonical --innvt-glass and fallback policy.",
+  "scope": "Responsive semantic Website HTML and Home/Privacy/404 using Framework Light/Dark Frosted Blurred Glass (--innvt-glass-blur-radius: 24px) with reduced-transparency, high-contrast, forced-colors, and solid fallbacks. No preference UI/storage, App dependency, or live provider workflow.",
+  "currentnessPolicy": "Recheck the three selected public file records and their source/rights bodies at adoption. Changed selected records must refuse until genuinely reconciled."
+}

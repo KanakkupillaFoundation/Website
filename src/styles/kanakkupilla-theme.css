@@ -1,0 +1,66 @@
+/* Product-owned root palette adapter; no generated Framework body is modified. */
+/* Roles: Kanakkupilla InnvtThemeBridge.axaml and ColorTokens.axaml. */
+/* This adapter intentionally supports only the actual Website root host. */
+:root {
+  color-scheme: light dark;
+}
+
+:root[data-appearance="light"] {
+  color-scheme: light;
+}
+
+:root[data-appearance="dark"] {
+  color-scheme: dark;
+}
+
+/* Forced colours keep the canonical system colours; high contrast keeps its
+   complete canonical root palette. Do not restate --innvt-glass here: the
+   canonical solid/reduced-transparency/high-contrast policy owns that input. */
+@media (forced-colors: none) {
+  :root:not([data-contrast="high"]) {
+    --innvt-background: #f5f6fa;
+    --innvt-surface: #ffffff;
+    --innvt-raised-surface: #fafbfd;
+    --innvt-solid-glass: #ffffff;
+    --innvt-border: #0f172a14;
+    --innvt-field-border: #0f172a1c;
+    --innvt-text: #14161f;
+    --innvt-secondary-text: #525866;
+    --innvt-muted-text: #5f6575;
+    --innvt-accent: #996e0f;
+    --innvt-on-accent: #ffffff;
+    --innvt-focus: #996e0f;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-appearance="light"]):not([data-contrast="high"]) {
+      --innvt-background: #09090b;
+      --innvt-surface: #121216;
+      --innvt-raised-surface: #1a1a21;
+      --innvt-solid-glass: #121216;
+      --innvt-border: #ffffff17;
+      --innvt-field-border: #ffffff24;
+      --innvt-text: #f4f5f8;
+      --innvt-secondary-text: #9ea4b3;
+      --innvt-muted-text: #858b99;
+      --innvt-accent: #e0b44a;
+      --innvt-on-accent: #14120a;
+      --innvt-focus: #e0b44a;
+    }
+  }
+
+  :root[data-appearance="dark"]:not([data-contrast="high"]) {
+    --innvt-background: #09090b;
+    --innvt-surface: #121216;
+    --innvt-raised-surface: #1a1a21;
+    --innvt-solid-glass: #121216;
+    --innvt-border: #ffffff17;
+    --innvt-field-border: #ffffff24;
+    --innvt-text: #f4f5f8;
+    --innvt-secondary-text: #9ea4b3;
+    --innvt-muted-text: #858b99;
+    --innvt-accent: #e0b44a;
+    --innvt-on-accent: #14120a;
+    --innvt-focus: #e0b44a;
+  }
+}

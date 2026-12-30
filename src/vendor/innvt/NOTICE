@@ -1,0 +1,22 @@
+Innvt Framework Web token, surface, and metric source snapshots
+
+The unmodified web/styles/design-tokens.css, web/styles/innvt-surfaces.css,
+and web/design/metrics.generated.json projections retain MPL-2.0.
+Copyright Aquavelle contributors; Innvt contributors.
+The CSS files retain their original SPDX, copyright and canonical-input declarations.
+The complete MPL-2.0 terms are in LICENSES/MPL-2.0.txt.
+
+Producer source: Framework. Dated selection-time control,
+file identities and canonical input are pinned in source-manifest.json.
+Adoption rechecks the selected records and source/rights bodies, without a
+whole-control dependency on unrelated later public additions.
+Design provenance: src/Innvt.Framework.Design/PROVENANCE.md. Its original token
+input derives from Aquavelle/Repositories/Shared/design/tokens.json (MPL-2.0;
+extraction-time SHA256 12802ab00f704fe4d991d33701795565d5026180fc6d36535efd50ded50524df).
+The current canonical design/tokens.json and its original MPL sidecar are
+identified in the manifest. Generated adapters remain source snapshots of
+that input, not independently maintained design decisions.
+
+No icon artwork, Apache icon family, generator, client controller or native
+implementation is included in this finite intake. Original product CSS remains
+separate; public source correspondence is not distribution/runtime acceptance.
