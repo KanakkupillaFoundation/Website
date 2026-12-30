@@ -125,7 +125,12 @@ jobs:
           echo "${RUNNER_TEMP}/bin" >> "${GITHUB_PATH}"
 
       - name: Scan full repository history
-        run: gitleaks git --redact --verbose .
+        run: |
+          if [ -f .gitleaks.toml ]; then
+            gitleaks git --redact --verbose --config .gitleaks.toml .
+          else
+            gitleaks git --redact --verbose .
+          fi
 
   oss-license-and-spdx:
     name: Apache-2.0, SPDX/REUSE & dependency license check
@@ -152,7 +157,7 @@ jobs:
           test -f SECURITY.md || { echo "Missing SECURITY.md (CNSA 2.0 policy)." >&2; exit 1; }
           test -f .github/CODEOWNERS || test -f CODEOWNERS || { echo "Missing CODEOWNERS file." >&2; exit 1; }
           for co in .github/CODEOWNERS CODEOWNERS; do
-            if [ -f "$co" ] && grep -v '^[[:space:]]*#' "$co" | grep -Fq "jirankurian-A0018-CYB"; then
+            if [ -f "$co" ] && grep -Eq '^[[:space:]]*[^#]*jirankurian-A0018-CYB' "$co"; then
               echo "CODEOWNERS must use @jirankurian, never an external/corporate handle." >&2
               exit 1
             fi
